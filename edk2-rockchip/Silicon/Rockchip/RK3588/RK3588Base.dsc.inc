@@ -319,9 +319,9 @@
   #
   gRockchipTokenSpaceGuid.PcdNetworkStackEnabledDefault|TRUE
   gRockchipTokenSpaceGuid.PcdNetworkStackIpv4EnabledDefault|TRUE
-  gRockchipTokenSpaceGuid.PcdNetworkStackIpv6EnabledDefault|TRUE
+  gRockchipTokenSpaceGuid.PcdNetworkStackIpv6EnabledDefault|FALSE
   gRockchipTokenSpaceGuid.PcdNetworkStackPxeBootEnabledDefault|FALSE
-  gRockchipTokenSpaceGuid.PcdNetworkStackHttpBootEnabledDefault|FALSE
+  gRockchipTokenSpaceGuid.PcdNetworkStackHttpBootEnabledDefault|TRUE
 
 [PcdsPatchableInModule]
   gEfiMdePkgTokenSpaceGuid.PcdUartDefaultBaudRate|1500000
